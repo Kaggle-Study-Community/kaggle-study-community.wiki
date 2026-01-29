@@ -19,19 +19,3 @@ Kaggle研究会では、毎月のテーマに対する  **感想・質問・称�
 （参加者のみ書き込み可能です）
 
 <br>
-
-## 参加者のGitHubリポジトリ一覧
-
-※個人名は含めず、GitHubユーザーネームのみ掲載しています。
-
-
-- **yk-lab**  
-  https://github.com/yk-lab/kaggle-study
-
-- **abc123**  
-  https://github.com/abc123/kaggle-notebooks-2025
-
-- **ml-beginner7**  
-  https://github.com/ml-beginner7/kaggle-study-hub
-
-（適宜追加）
