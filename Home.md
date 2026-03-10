@@ -9,7 +9,9 @@ Kaggleコンペに取り組む中で、自分のコードの理由や根拠を�
 **・継続的な学習習慣**<br>
 
 
-## 研究会メンバーリポジトリ
+## 研究会メンバーリポジトリ📚
+研究会メンバーの個人リポジトリのリンクです。<br>
+ここから、どのようなコードを各人が作成しているのかを確認できます。<br>
 [KoeiObara](https://github.com/KoeiObara/kaggle-study/tree/main) <br>
 [TakumiSato0207](https://github.com/TakumiSato0207/kaggle-study/tree/main) <br>
 [misakiikema](https://github.com/misakiikema/kaggle-study/tree/main) <br>
