@@ -8,7 +8,7 @@ Kaggleコンペに取り組む中で、自分のコードの理由や根拠を�
 **・知識の定着と応用力**<br>
 **・継続的な学習習慣**<br>
 
-<br>
+
 ## 研究会メンバーリポジトリ
 [KoeiObara](https://github.com/KoeiObara/kaggle-study/tree/main)
 TakumiSato0207
