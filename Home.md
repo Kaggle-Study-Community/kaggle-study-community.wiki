@@ -10,10 +10,11 @@ Kaggleコンペに取り組む中で、自分のコードの理由や根拠を�
 
 
 ## 研究会メンバーリポジトリ
-[KoeiObara](https://github.com/KoeiObara/kaggle-study/tree/main)
-TakumiSato0207
-misakiikema
-star6hope27
+[KoeiObara](https://github.com/KoeiObara/kaggle-study/tree/main) <br>
+[TakumiSato0207](https://github.com/TakumiSato0207/kaggle-study/tree/main) <br>
+[misakiikema](https://github.com/misakiikema/kaggle-study/tree/main) <br>
+[star6hope27](https://github.com/star6hope27/kaggle.study/tree/main) <br>
+[yskworks](https://github.com/yskworks/kaggle-study/tree/main) <br>
 
 ## フィードバック・質問・感想はこちら💬（Discussionsへ）
 
