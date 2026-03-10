@@ -9,6 +9,11 @@ Kaggleコンペに取り組む中で、自分のコードの理由や根拠を�
 **・継続的な学習習慣**<br>
 
 <br>
+## 研究会メンバーリポジトリ<br>
+[KoeiObara](https://github.com/KoeiObara/kaggle-study/tree/main)
+TakumiSato0207
+misakiikema
+star6hope27
 
 ## フィードバック・質問・感想はこちら💬（Discussionsへ）
 
