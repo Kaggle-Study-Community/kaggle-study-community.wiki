@@ -24,14 +24,20 @@
 ⇒数値データの「分布（ばらつき）」や「傾向」を視覚的に把握できる。<br>
 
 #### 箱ひげ図(boxplot)
-<img width="572" height="463" alt="image" src="https://github.com/user-attachments/assets/896911cc-1682-4e9e-ad5d-83cd58fbe2eb" /><br>
-⇒データの分布、ばらつき具合、および外れ値を視覚的に把握できる。<br>
+データの分布、ばらつき具合、および外れ値を視覚的に把握できる。<br>
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/896911cc-1682-4e9e-ad5d-83cd58fbe2eb" /><br>
 
 #### 相関ヒートマップ(corr+heatmap)
+複数特徴量間の相関関係を一度に確認できる。<br>
 <img width="500" height="377" alt="image" src="https://github.com/user-attachments/assets/f60101c8-3342-4f64-8270-013bbcbd3c90" /><br>
-⇒複数特徴量間の相関関係を一度に確認できる。
+
 
 ### EDAライブラリ
+#### ydata-profiling（ProfileReport）
+データ全体の統計量、各カラムの基本統計量、関係散布図、相関係数、ヒートマップ、欠損値などをレポーティングしてくれる。<br>
+https://docs.profiling.ydata.ai/latest/getting-started/concepts/<br>
+<img width="800" height="350" alt="image" src="https://github.com/user-attachments/assets/92ba49bc-bf08-43dd-96b6-181bcbd3c8d9" /><br>
+
 
 
 
