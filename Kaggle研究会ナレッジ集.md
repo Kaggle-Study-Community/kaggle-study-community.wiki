@@ -58,7 +58,7 @@ https://docs.kanaries.net/ja/pygwalker<br>
 <br>
 #### 比率特徴量(A/B)
 
-
+#### 差分・乖離特徴量（A−平均、|A−基準|）
 
 
 ### 特徴量変換(Feature Transformation)
